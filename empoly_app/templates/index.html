@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>office employee management system</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{% static 'css/main.css' %}" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="text-center mb-4">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Office Workspace" class="img-fluid rounded shadow" style="max-height: 300px; width: 100%; object-fit: cover;">
+        </div>
+        <h1 class="text-center">Employee Management System</h1>
+        <p style="text-align: center; color: #666; margin: 20px 0;">Welcome to your office employee management portal</p>
+        <hr>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+            <a class="btn btn-primary" href="/all_emp" role="button">👁️ View All Employees</a>
+            <a class="btn btn-primary" href="/add_emp" role="button">➕ Add Employee</a>
+            <a class="btn btn-primary" href="/remove_emp" role="button">🗑️ Remove Employee</a>
+            <a class="btn btn-primary" href="/filter_emp" role="button">🔍 Filter Employees</a>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+  </body>
+</html>
